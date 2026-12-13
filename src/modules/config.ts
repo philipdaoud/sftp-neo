@@ -230,7 +230,9 @@ export function newConfig(basePath) {
 
               'AGENTS.md',
               'CLAUDE.md',
+              '.agents',
               '.claude',
+              '.codex',
               '.cursor',
 
               '*.log',
