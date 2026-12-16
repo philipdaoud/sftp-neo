@@ -898,7 +898,7 @@
     "ignore": "^7.0.0",
     "lodash.debounce": "^4.0.8",
     "lru-cache": "^11.5.0",
-    "ssh-config": "^5.1.0",
+    "ssh-config": "^5.3.2",
     "ssh2": "^1.15.0",
     "tmp": "^0.2.3",
     "upath": "^3.0.7",
